@@ -5,7 +5,7 @@ beautifulsoup4==4.15.0
 lxml==6.1.2
 markdownify==1.2.4
 cloakbrowser==0.7.3
-playwright==1.65.2
+playwright==1.65.3
 openpyxl==3.1.5
 psycopg2-binary==2.9.12
 certifi==2026.11.20
